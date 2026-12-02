@@ -4,6 +4,19 @@ An interactive Power BI dashboard that analyses a bank's loan portfolio across *
 
 ---
 
+## 🔗 Quick Links
+
+Click a link to open the respective dashboard screenshot:
+
+| Page | Screenshot | Jump to details |
+|---|---|---|
+| Loan Analysis | [loan-analysis.png](images/loan-analysis.png) | [Details](#1-loan-analysis) |
+| Customer Analysis | [customer-analysis.png](images/customer-analysis.png) | [Details](#2-customer-analysis) |
+| Risk & Delinquency | [risk-delinquency.png](images/risk-delinquency.png) | [Details](#3-risk--delinquency) |
+| Branch Performance | [branch-performance.png](images/branch-performance.png) | [Details](#4-branch-performance) |
+
+---
+
 ## 📁 Repository Structure
 
 ```
@@ -24,7 +37,7 @@ An interactive Power BI dashboard that analyses a bank's loan portfolio across *
 The report has **4 pages** with a shared header and a page navigator on the left for switching between views.
 
 ### 1. Loan Analysis
-![Loan Analysis](images/loan-analysis.png)
+[![Loan Analysis](images/loan-analysis.png)](images/loan-analysis.png)
 
 - **KPI cards:** Total Loans (16K), Loans Approved (12.5K), Average Funds (2M), Average Interest Rate (11)
 - **Donut chart:** Total Loans by Loan Type (Personal, Home, Auto, Business, Gold, Education)
@@ -32,7 +45,7 @@ The report has **4 pages** with a shared header and a page navigator on the left
 - **Funnel chart:** Total Loans by Application Status (Approved / Rejected / Under Review)
 
 ### 2. Customer Analysis
-![Customer Analysis](images/customer-analysis.png)
+[![Customer Analysis](images/customer-analysis.png)](images/customer-analysis.png)
 
 - **KPI cards:** Average Annual Income (867.88K), Average Credit Score (714.21), Average Age (37.96), Customer Count (10K)
 - **Map:** State-wise funds
@@ -42,7 +55,7 @@ The report has **4 pages** with a shared header and a page navigator on the left
 - **Bar chart:** Customers by Employment Type
 
 ### 3. Risk & Delinquency
-![Risk & Delinquency](images/risk-delinquency.png)
+[![Risk & Delinquency](images/risk-delinquency.png)](images/risk-delinquency.png)
 
 - **KPI cards:** Average DTI (34.11), Average LTV (67.74), Principal to be paid (₹25.754bn), Interest Amount paid (₹3.364bn)
 - **Pie chart:** Payment Amount by Payment Status (Paid vs Not Paid)
@@ -51,7 +64,7 @@ The report has **4 pages** with a shared header and a page navigator on the left
 - **Slicers:** Year and Ownership Type (Mortgage, Other, Own, Rent)
 
 ### 4. Branch Performance
-![Branch Performance](images/branch-performance.png)
+[![Branch Performance](images/branch-performance.png)](images/branch-performance.png)
 
 - **KPI cards:** Total Branches (75), Total Employees (3.23K)
 - **Waterfall chart:** Total Loans by State & Region
