@@ -11,9 +11,9 @@ Click a link to open the respective dashboard screenshot:
 | Page | Screenshot | Jump to details |
 |---|---|---|
 | Loan Analysis | ![loan-analysis.png](loan-analysis.png) |
-| Customer Analysis | [customer-analysis.png](images/customer-analysis.png) | [Details](#2-customer-analysis) |
-| Risk & Delinquency | [risk-delinquency.png](images/risk-delinquency.png) | [Details](#3-risk--delinquency) |
-| Branch Performance | [branch-performance.png](images/branch-performance.png) | [Details](#4-branch-performance) |
+| Customer Analysis | ![customer-analysis.png](images/customer-analysis.png) | 
+| Risk & Delinquency | ![risk-delinquency.png](images/risk-delinquency.png) | [Details](#3-risk--delinquency) |
+| Branch Performance | ![branch-performance.png](images/branch-performance.png) | [Details](#4-branch-performance) |
 
 ---
 
